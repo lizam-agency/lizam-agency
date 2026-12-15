@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="لزام lizam وكالة تسويق متكاملة: ميديا باينج، سوشيال ميديا، SEO، إعلانات ممولة، مؤثرين، هوية بصرية ومواقع.">
+<title>لزام للتسويق</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&display=swap">
+<style>
+/* Layout: عمود واحد متدرج، الهيرو بحرف "ل" عملاق داخل مربع ملوّن، ثم شبكة خدمات، خطوات، قطاعات، أسئلة، تواصل */
+:root{
+  --bg:#FFFFFF; --surface:#F4FAF9; --fg:#0B2B33; --muted:#4A6A6F; --line:#D5E8E5;
+  --accent:#12A594; --accent-fg:#FFFFFF; --soft:#DFF5EF; --link:#0B7A6E;
+  --btn:linear-gradient(135deg,#0A5F73 0%,#0C8274 100%);
+  --block-bg:linear-gradient(135deg,#0A5F73 0%,#12A594 52%,#5AD6A0 100%);
+  --brand-text:linear-gradient(90deg,#0A6B7D 0%,#0E9A87 100%);
+  --contact-bg:linear-gradient(135deg,#084C5C 0%,#0A7A74 70%,#0C8274 100%);
+  --block-fg:#FFFFFF; --mark:#FFFFFF;
+  --display:"Readex Pro","IBM Plex Sans Arabic",Tahoma,sans-serif;
+  --text:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#08171B; --surface:#0F2429; --fg:#E9F7F5; --muted:#9FC2BF; --line:#1F3D42;
+    --accent:#5AD6A0; --accent-fg:#08171B; --soft:#12352F; --link:#5AD6A0;
+    --brand-text:linear-gradient(90deg,#5AD6A0 0%,#A6EFD2 100%); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#08171B; --surface:#0F2429; --fg:#E9F7F5; --muted:#9FC2BF; --line:#1F3D42;
+  --accent:#5AD6A0; --accent-fg:#08171B; --soft:#12352F; --link:#5AD6A0;
+  --brand-text:linear-gradient(90deg,#5AD6A0 0%,#A6EFD2 100%); color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--text);font-size:16px;line-height:1.75;direction:rtl;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.25;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:72px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--link);margin-bottom:12px}
+.sec-title{font-size:clamp(26px,4vw,40px);font-weight:700;max-width:22ch}
+.sec-sub{color:var(--muted);max-width:56ch;margin-top:14px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px}
+.logo-mark{width:42px;height:42px;background:var(--block-bg);color:var(--mark);display:grid;place-items:center;border-radius:12px;flex:none}
+.logo-mark svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round}
+.wm{display:flex;align-items:baseline;gap:7px;line-height:1}
+.wm b{font-family:var(--display);font-weight:700;font-size:25px}
+.wm small{font-family:var(--display);font-weight:500;font-size:17px;letter-spacing:.06em;direction:ltr;unicode-bidi:isolate;background:var(--brand-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;font-size:15px;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--fg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--btn);color:#fff;font-family:var(--display);font-weight:600;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--fg);filter:none}
+.bar .btn{padding:9px 18px}
+
+/* hero */
+.hero{padding-block:56px 64px}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,64px);font-weight:700;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;background:var(--brand-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{margin-top:22px;font-size:18px;color:var(--muted);max-width:50ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);background:var(--surface);padding:5px 14px;border-radius:99px;font-size:14px;color:var(--muted)}
+.glyph{background:var(--block-bg);color:var(--mark);border-radius:6px;aspect-ratio:1/1.05;max-width:100%;display:grid;place-items:center;position:relative;overflow:hidden}
+.glyph svg{width:54%;height:auto;stroke:var(--mark);fill:none;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round}
+.glyph .tag{position:absolute;bottom:18px;inset-inline:18px;display:flex;justify-content:space-between;gap:10px;color:var(--block-fg);font-size:13px;font-weight:500}
+.glyph .tag span{background:rgba(5,40,48,.35);padding:3px 12px;border-radius:99px}
+
+/* platforms strip */
+.strip{border-block:1px solid var(--line);padding-block:20px;background:var(--surface)}
+.strip-in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px;color:var(--muted);font-size:15px}
+.strip-in b{color:var(--fg);font-family:var(--display);font-weight:600}
+.strip-in span{font-family:var(--display);font-weight:500;color:var(--fg)}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:40px}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;min-width:0;transition:border-color .15s}
+.svc:hover{border-color:var(--accent)}
+.ico{width:44px;height:44px;border-radius:4px;background:var(--soft);color:var(--link);display:grid;place-items:center}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:19px;font-weight:600}
+.svc p{color:var(--muted);font-size:15px}
+
+/* process */
+.proc{background:var(--surface);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;margin-top:40px;counter-reset:s}
+.step{padding:6px 24px 6px 20px;border-inline-start:1px solid var(--line);counter-increment:s;min-width:0}
+.step:first-child{border-inline-start:0;padding-inline-start:0}
+.step::before{content:counter(s,decimal);display:block;font-family:var(--display);font-weight:700;font-size:44px;line-height:1.1;color:var(--link);margin-bottom:10px}
+.step h3{font-size:19px;font-weight:600;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px 24px;margin-top:36px}
+.num{border-top:2px solid var(--fg);padding-top:14px}
+.num b{display:block;font-family:var(--display);font-size:clamp(40px,6vw,60px);font-weight:700;line-height:1.35;margin-bottom:4px;font-variant-numeric:lining-nums tabular-nums}
+.num span{color:var(--muted);font-size:15px}
+
+/* sectors */
+.sectors{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;padding:0;list-style:none}
+.sectors li{font-family:var(--display);font-weight:500;font-size:17px;padding:10px 22px;border:1px solid var(--line);background:var(--surface);border-radius:4px}
+
+/* why */
+.why{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start}
+.why ul{list-style:none;padding:0;margin:0;display:grid;gap:22px}
+.why li{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+.why li i{grid-row:span 2;width:10px;height:10px;background:var(--accent);margin-top:11px;border-radius:2px}
+.why li b{font-family:var(--display);font-weight:600;font-size:18px}
+.why li span{color:var(--muted);font-size:15px}
+
+/* faq */
+.faq{max-width:780px;margin-top:32px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--display);font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--link);flex:none}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;max-width:62ch}
+
+/* contact */
+.contact{background:var(--contact-bg);color:var(--block-fg)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact h2{font-size:clamp(28px,4.5vw,46px);font-weight:700}
+.contact .info{margin-top:24px;display:grid;gap:10px;opacity:.92}
+.contact .info b{font-family:var(--display);font-weight:600}
+.contact .info span{direction:ltr;unicode-bidi:isolate;display:inline-block}
+form{background:var(--surface);color:var(--fg);padding:26px;border-radius:6px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:11px 12px;width:100%;min-width:0}
+textarea{min-height:96px;resize:vertical}
+form .btn{width:100%}
+.result{display:none;font-size:14px;color:var(--muted)}
+.result.on{display:block}
+.result a{color:var(--link);font-weight:600}
+
+footer{padding-block:28px;color:var(--muted);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media (max-width:860px){
+  nav{display:none}
+  .hero-grid,.why,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .glyph{aspect-ratio:1/.8;max-width:420px}
+  section{padding-block:56px}
+  .step{border-inline-start:0;padding-inline:0;border-top:1px solid var(--line);padding-top:18px}
+  .step:first-child{border-top:0;padding-top:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div dir="rtl" lang="ar">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="لزام lizam"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M25 6v19c0 5.500-3.500 8-9 8h-6" stroke-width="4.6"/><circle cx="11" cy="24" r="3.400" fill="#FFC93C" stroke="none"/></svg></span><span class="wm"><b>لزام</b><small>lizam</small></span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#services">خدماتنا</a>
+      <a href="#process">طريقة الشغل</a>
+      <a href="#sectors">القطاعات</a>
+      <a href="#faq">أسئلة شائعة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn" href="#contact">استشارة مجانية</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">وكالة تسويق متكاملة</p>
+      <h1>كل خدمات التسويق <em>تحت سقف واحد</em></h1>
+      <p class="lead">لزام بتدير لك الميديا باينج والسوشيال ميديا والسيو والحملات الإعلانية والهوية البصرية. فريق واحد يفهم هدفك ويتابع النتيجة معاك لحد ما توصل.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">ابدأ مشروعك مع لزام</a>
+        <a class="btn ghost" href="#services">شوف خدماتنا</a>
+      </div>
+      <ul class="chips" aria-label="أبرز الخدمات">
+        <li>ميديا باينج</li><li>سوشيال ميديا</li><li>SEO</li><li>إعلانات ممولة</li><li>مؤثرين</li><li>هوية بصرية</li>
+      </ul>
+    </div>
+    <div class="glyph" aria-hidden="true">
+      <svg viewBox="0 0 40 40"><path d="M25 6v19c0 5.500-3.500 8-9 8h-6" stroke-width="4.6"/><circle cx="11" cy="24" r="3.400" fill="#FFC93C" stroke="none"/></svg>
+      <div class="tag"><span>استراتيجية</span><span>تنفيذ</span><span>قياس</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap strip-in">
+    <b>بنشتغل على</b>
+    <span>Meta</span><span>Google</span><span>TikTok</span><span>Snapchat</span><span>X</span><span>LinkedIn</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow">خدماتنا</p>
+    <h2 class="sec-title">كل اللي علامتك محتاجاه عشان تتشاف وتبيع</h2>
+    <p class="sec-sub">تقدر تاخد خدمة واحدة أو باقة كاملة. في الحالتين فيه خطة واضحة وتقرير بيوريك أثر كل جنيه صرفته.</p>
+    <div class="grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+        <h3>الميديا باينج</h3>
+        <p>تخطيط وشراء المساحات الإعلانية على المنصات المناسبة لجمهورك، بميزانية متوزعة صح وتفاوض على أفضل سعر.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+        <h3>إدارة السوشيال ميديا</h3>
+        <p>خطة محتوى شهرية، تصميم ونشر، وردود على الجمهور. حساباتك تفضل نشطة وبصوت علامتك.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg></div>
+        <h3>تحسين محركات البحث SEO</h3>
+        <p>تحليل الكلمات المفتاحية وتحسين الموقع والمحتوى عشان تظهر في أول نتائج جوجل لما العميل يدور عليك.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+        <h3>الحملات الإعلانية</h3>
+        <p>إدارة إعلانات Meta وGoogle وTikTok وSnapchat مع اختبار مستمر للإعلانات وتحسين تكلفة النتيجة.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg></div>
+        <h3>الفيديو والموشن جرافيك</h3>
+        <p>إعلانات وريلز وفيديوهات شرح قصيرة بتوصل الفكرة في ثواني وتخلي الناس تكمل مشاهدة.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.7-5.5 7-5.5s6.200 1.900 7 5.500"/></svg></div>
+        <h3>حملات المؤثرين</h3>
+        <p>اختيار المؤثرين المناسبين لجمهورك، والتعاقد وإدارة الحملة وقياس النتيجة الفعلية مش الظهور بس.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>الهوية البصرية</h3>
+        <p>لوجو وألوان وخطوط ودليل استخدام، عشان علامتك تبان بنفس الشكل في كل مكان.</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.500h.01M10 6.500h.01"/></svg></div>
+        <h3>المواقع والمتاجر الإلكترونية</h3>
+        <p>تصميم وتطوير موقع سريع وسهل على الموبايل، ومتجر جاهز للبيع والدفع والشحن.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="proc">
+  <div class="wrap">
+    <p class="eyebrow">طريقة الشغل</p>
+    <h2 class="sec-title">من أول مكالمة لحد النتيجة، الخطوات واضحة</h2>
+    <div class="steps">
+      <div class="step"><h3>نفهم مشروعك</h3><p>جلسة تعارف نعرف فيها منتجك وجمهورك ومنافسيك وهدفك الحقيقي من التسويق.</p></div>
+      <div class="step"><h3>نرسم الخطة</h3><p>استراتيجية مكتوبة بالقنوات والميزانية والمحتوى والمواعيد، توافق عليها قبل ما نبدأ.</p></div>
+      <div class="step"><h3>ننفذ</h3><p>فريق التصميم والمحتوى والإعلانات يشتغل بالتوازي، وانت تشوف كل حاجة قبل النشر.</p></div>
+      <div class="step"><h3>نقيس ونحسّن</h3><p>تقرير دوري بالأرقام، وبنعدل الحملات على أساس اللي بيشتغل فعلاً.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="numbers">
+  <div class="wrap">
+    <p class="eyebrow">لزام باختصار</p>
+    <h2 class="sec-title">شريك واحد بدل خمس شركات</h2>
+    <div class="nums">
+      <div class="num"><b>8</b><span>خدمات تسويقية تحت سقف واحد</span></div>
+      <div class="num"><b>6</b><span>منصات إعلانية بنديرها</span></div>
+      <div class="num"><b>1</b><span>مسؤول حساب بيتابع معاك يومياً</span></div>
+      <div class="num"><b>شهري</b><span>تقرير أداء بالأرقام والتوصيات</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="sectors" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">القطاعات</p>
+    <h2 class="sec-title">بنشتغل مع مشاريع من كل نوع</h2>
+    <ul class="sectors">
+      <li>التجارة الإلكترونية</li><li>العقارات</li><li>المطاعم والكافيهات</li><li>العيادات والمراكز الطبية</li><li>التعليم والتدريب</li><li>الأزياء والتجميل</li><li>الشركات الناشئة</li><li>الخدمات والـB2B</li>
+    </ul>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="wrap why">
+    <div>
+      <p class="eyebrow">ليه لزام</p>
+      <h2 class="sec-title">فريق يشتغل على هدفك مش على الشكل بس</h2>
+    </div>
+    <ul>
+      <li><i></i><b>خطة على مقاس مشروعك</b><span>مفيش باقات جاهزة مفروضة. نبدأ من هدفك وميزانيتك.</span></li>
+      <li><i></i><b>شفافية في الأرقام</b><span>تشوف الصرف والنتائج أول بأول، وكل إعلان له تكلفة واضحة.</span></li>
+      <li><i></i><b>تنفيذ سريع</b><span>تصميم ومحتوى وإعلانات من نفس الفريق، فمفيش تأخير بين الأقسام.</span></li>
+      <li><i></i><b>تواصل مباشر</b><span>مسؤول حساب واحد بترد عليه على واتساب في أي وقت شغل.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow">أسئلة شائعة</p>
+    <h2 class="sec-title">أي سؤال في بالك، غالباً إجابته هنا</h2>
+    <div class="faq">
+      <details><summary>أبدأ بإيه لو ميزانيتي صغيرة؟</summary><p>نبدأ بقناة واحدة أو اتنين فيهم أعلى فرصة للبيع، ونقيس النتيجة شهر أو اتنين، وبعدها نوسّع على أساس الأرقام.</p></details>
+      <details><summary>إيه الأنسب لمشروعي: محتوى ولا إعلانات ممولة؟</summary><p>الاتنين بيكملوا بعض. المحتوى يبني الثقة على المدى الطويل، والإعلانات توصلك للناس بسرعة. نحدد النسبة بينهم حسب مرحلة مشروعك.</p></details>
+      <details><summary>أقدر آخد خدمة واحدة بس؟</summary><p>أكيد. تقدر تبدأ بالسيو أو إدارة الحسابات أو الإعلانات لوحدها، وتضيف باقي الخدمات وقت ما تحتاجها.</p></details>
+      <details><summary>إزاي أتابع نتيجة الحملات؟</summary><p>بتوصلك تقارير دورية بالأرقام الأساسية: الوصول والتفاعل والتكلفة والمبيعات، مع توصياتنا للخطوة الجاية.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>خلينا نتكلم عن مشروعك</h2>
+      <p style="margin-top:14px;max-width:44ch;opacity:.92">ابعت لنا نبذة سريعة وهنرد عليك بخطة مبدئية واستشارة مجانية.</p>
+      <div class="info">
+        <div><b>واتساب وموبايل:</b> <span>01022902808</span></div>
+        <div><b>الإيميل:</b> <span>lammarketingagency01@gmail.com</span></div>
+      </div>
+    </div>
+    <form id="lead" novalidate>
+      <label for="f-name">الاسم
+        <input id="f-name" name="name" autocomplete="name" required>
+      </label>
+      <label for="f-brand">اسم النشاط أو الشركة
+        <input id="f-brand" name="brand">
+      </label>
+      <label for="f-need">محتاج إيه؟
+        <select id="f-need" name="need">
+          <option>ميديا باينج</option>
+          <option>إدارة السوشيال ميديا</option>
+          <option>SEO</option>
+          <option>الحملات الإعلانية</option>
+          <option>مؤثرين</option>
+          <option>هوية بصرية</option>
+          <option>موقع أو متجر إلكتروني</option>
+          <option>مش متأكد، عايز استشارة</option>
+        </select>
+      </label>
+      <label for="f-msg">نبذة عن مشروعك
+        <textarea id="f-msg" name="msg"></textarea>
+      </label>
+      <button class="btn" type="submit">جهّز رسالة واتساب</button>
+      <p class="result" id="result" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>لزام lizam للتسويق © 2026</span>
+    <span>كل خدمات الماركتينج، في مكان واحد.</span>
+  </div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var PHONE = "201022902808"; /* الرقم بصيغة دولية بدون + */
+  var form = document.getElementById("lead");
+  var result = document.getElementById("result");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("f-name").value.trim();
+    if(!name){ result.textContent = "اكتب اسمك الأول عشان نعرف نكلمك."; result.className = "result on"; return; }
+    var brand = document.getElementById("f-brand").value.trim();
+    var need = document.getElementById("f-need").value;
+    var msg = document.getElementById("f-msg").value.trim();
+    var text = "أهلاً لزام، أنا " + name + (brand ? " من " + brand : "") + ".\nمحتاج: " + need + (msg ? "\n" + msg : "");
+    var url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text);
+    result.innerHTML = "الرسالة جاهزة. <a href=\"" + url + "\" target=\"_blank\" rel=\"noopener\">افتح واتساب وابعتها</a>";
+    result.className = "result on";
+  });
+})();
+</script>
+</body>
+</html>
